@@ -4,6 +4,12 @@
 pocket_hids.zip
 pocket_hids_temp/
 
+# Exceção: o pitch deck editável (10 slides) para a Reitoria é um entregável
+!pitch/Pocket_HIDS_Pitch.pptx
+
+# Artefatos de pré-visualização gerados pelo preview.py (não versionar)
+pitch/_preview/
+
 # Sistema
 .DS_Store
 Thumbs.db
